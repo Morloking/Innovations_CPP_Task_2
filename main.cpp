@@ -1,5 +1,4 @@
 #include <iostream>
-#include <clocale>
 #include <vector>
 #include <variant>
 #include <string>
@@ -45,12 +44,11 @@ void handlerVariant() {
         std::cout << "\n";
     }
     else {
-        std::cout << "Uncorrect type. Please try to run finction again\n";
+        std::cout << "Incorrect result. Please try to run function again\n";
     }
 }
 
 int main() {
-	setlocale(LC_ALL, "RUSSIAN");
 
     handlerVariant();
     
